@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pexels</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="assets/pexels-favicon.ico" rel="shortcut icon" type="image/x-icon">
+    <link href="style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="assets/pexels-logo.png" alt="pexels" height="30">
+                </a>
+                <form class="d-flex" role="search" id="searchForm">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Cerca immagine..."
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit" id="searchButton">Cerca</button>
+                </form>
+
+            </div>
+        </nav>
+    </header>
+    <main class="py-5">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3" id="imgResult">
+
+            </div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <div class="modal fade" id="imgModal" tabindex="-1" aria-hidden="true">
+        <button type="button" class="btn btn-danger btn-sm position-fixed top-0 start-0 m-3 rounded-circle z-3"
+            data-bs-dismiss="modal" aria-label="Close" style="width: 40px; height: 40px; padding: 0;">X</button>
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0 d-flex align-items-center justify-content-center">
+                    <img id="imgModalImg" class="img-fluid rounded" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
